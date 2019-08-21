@@ -1,1 +1,0 @@
-[Link to the PDF](https://github.com/monnyy/CoenElec390/blob/master/Docs/Sprint_Assignment_1_D.pdf).
