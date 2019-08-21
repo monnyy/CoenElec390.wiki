@@ -1,4 +1,4 @@
-## Hello (:  
+## Hello 🙃  
 Welcome to the CoenElec390 wiki!
 
 
